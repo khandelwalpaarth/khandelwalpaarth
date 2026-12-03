@@ -2,23 +2,16 @@
 
 ### B.Tech CSE (AI & ML) Student | Aspiring Full Stack Developer
 
-<p align="left"> <a href="https://twitter.com/kh_paarth" target="blank"><img src="https://img.shields.io/twitter/follow/kh_paarth?logo=twitter&style=for-the-badge" alt="kh_paarth" /></a> </p>
+
 
 - 🔭 I'm currently working on **Building beginner-friendly Python and web development projects**
 
 - 🌱 I'm currently learning **Python, HTML, CSS, JavaScript, SQL and AI/ML**
 
-- 👯 I'm looking to collaborate on **Beginner-friendly web development, Python and AI/ML projects**
+- 💬 Ask me about **Python, HTML, CSS, JavaScript & GitHub.**
 
-- 🤝 I'm looking for help with **Building real-world projects and improving my problem-solving skills**
+- 📫 Mail me at: **khandelwalpaarth009@gmail.com**
 
-- 💬 Ask me about **Python, HTML, CSS, GitHub and beginner web development**
-
-- 📫 How to reach me **khandelwalpaarth009@gmail.com**
-
-- ⚡ Fun fact **I enjoy turning ideas into projects and learning by building.**
-
-- 👨‍💻 All of my projects are available at **[https://khandelwalpaarth.github.io/Parth-Khandelwal---Portfolio/](https://khandelwalpaarth.github.io/Parth-Khandelwal---Portfolio/)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
